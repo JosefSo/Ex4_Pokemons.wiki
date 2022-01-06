@@ -38,7 +38,11 @@ Ash is the faster and better agent
 
 Misty, the second base:
 
+<img src="https://i.imgur.com/VoX0NNa.png" width="100" height="200">
+
 Brock, the worse agent:
+
+<img src="https://i.imgur.com/9dpICXc.png" width="100" height="200">
 
 # Pokemons
 There are in total 11 pokemons, each pokemon worth between 5-15 points.
