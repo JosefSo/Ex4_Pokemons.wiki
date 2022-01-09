@@ -1,4 +1,9 @@
 Welcome to the Ex4_Pokemons wiki!
+# Algorithms
+
+danielsort- this alogrithm calculates the value of a route and then the agent will go from the worse pokemon to the best
+sortbypath - the agent will take the closest pokemon every time.
+
 
 # GUI
 The GUI is a major part of this project, We composed a unique theme song for the game special for this project. 
