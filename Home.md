@@ -45,6 +45,7 @@ Brock, the worse agent:
 <img src="https://i.imgur.com/9dpICXc.png" width="100" height="200">
 
 # Pokemons
+The face of the pokemons is defined if his type is 1 he will look right. if it -1 it will look left.
 There are in total 11 pokemons, each pokemon worth between 5-15 points.
 The list of them:
 Rattata - 5 points.
